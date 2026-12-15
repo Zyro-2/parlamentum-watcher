@@ -1,6 +1,6 @@
 # parlamentum-watcher
 
-A small browser-side polling library for watching profile data from explicitly configured Parlamentum endpoints. It reads a token from a localStorage key you name, makes same-origin `GET` requests, and calls your handlers when a response changes. Made by yours truly, ZYRO!!!!!!🥳🥳🤪🥳🤪
+A small browser-side polling library for watching profile data from explicitly configured Parlamentum endpoints. It reads a token from a localStorage key you name, makes same-origin `GET` requests, and calls your handlers when a response changes. Made by yours truly, ZYRO!!!!!!🥳🥳🤪🥳🤪 (with just a lil copilot🤫)
 
 ## Install
 
