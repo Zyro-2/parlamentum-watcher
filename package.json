@@ -1,0 +1,13 @@
+{
+  "name": "parlamentum-watcher",
+  "version": "1.0.0",
+  "description": "Configurable client-side polling for authorized Parlamentum profile endpoints",
+  "type": "module",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
